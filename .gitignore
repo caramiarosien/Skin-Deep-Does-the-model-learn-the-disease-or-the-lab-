@@ -1,0 +1,12 @@
+# data are downloaded, not versioned
+data/*
+!data/README.md
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
