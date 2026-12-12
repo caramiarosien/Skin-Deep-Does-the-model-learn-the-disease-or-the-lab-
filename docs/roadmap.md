@@ -16,3 +16,4 @@ Planned at 10 to 15 hours per week. Each step ends with a commit and a short not
 ## Progress
 
 - 12.12.2026: repository set up (README, data notes, roadmap, drug target list).
+- 12.12.2026: step 1 done (code by Claude). Sample table reproduces the reference counts; saved as `data/processed/samples.csv`.

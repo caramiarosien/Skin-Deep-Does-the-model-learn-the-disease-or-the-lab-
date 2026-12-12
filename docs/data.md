@@ -34,7 +34,7 @@ https://ftp.ncbi.nlm.nih.gov/geo/series/GSE306nnn/GSE306437/matrix/GSE306437_ser
 
 - **GSE121212:** the sample names in the count matrix (for example `AD_004_lesional`, `CTRL_...`) already contain diagnosis and skin type. The count matrix has gene symbols as row names.
 - **GSE154200:** the count matrix contains 564 columns, but only 376 samples are described in GEO. Use only the described ones (matched by sample title such as `MUC2676`). Lesional versus non-lesional is stored in `!Sample_source_name_ch1`, not in the characteristics lines. The study also records its own internal `batch id` (1 to 7).
-- **GSE306437:** genes are Entrez IDs, not symbols, so they need a mapping before genes can be compared across studies. Columns are library names; the link to GEO samples is the "Library name" in the sample description. Lesional status and visit (week 1 or week 12) are separate characteristics. Use week 1 only.
+- **GSE306437:** genes are Entrez IDs, not symbols, so they need a mapping before genes can be compared across studies. Columns are library names; the link to GEO samples is the "Library name" in the sample description. Lesional status and visit (week 1 or week 12) are separate characteristics. Use week 1 only. Non-lesional samples are titled `PL` (for example `101V1PL`). Two people have two lesional and two non-lesional samples at week 1 (titles ending in 1 and 2), so the 22 psoriasis lesions come from 21 people and the 16 atopic dermatitis lesions from 15.
 - **Gene overlap:** not every gene is measured in every study (CCL27 is missing in GSE121212). Use genes present in all three.
 
 ## Possible later additions

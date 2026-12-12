@@ -42,7 +42,13 @@ docs/        roadmap, data notes, drug target list
 
 ## Use of AI
 
-The project idea, the roadmap and this README were developed with the help of Claude (Anthropic). Before the project started, an AI-written feasibility check confirmed that the public data are suitable; that code is not part of this repository. All analysis code in this repository is written by me. I use AI for explanations, debugging hints and code review, not to write the analysis.
+The project idea, the roadmap and this README were developed with the help of Claude (Anthropic). Before the project started, an AI-written feasibility check confirmed that the public data are suitable; that code is not part of this repository.
+
+Code written by Claude is committed under the author name "Claude (AI assistant)" and says so at the top of the file. Code I write myself is committed under my name.
+
+| Step | Code written by |
+| --- | --- |
+| 1. Data loading (`src/data.py`, `notebooks/01_data.ipynb`) | Claude |
 
 ## Author
 
